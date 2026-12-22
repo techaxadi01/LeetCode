@@ -1,90 +1,20 @@
-# ==========================================
-# Operating System Files
-# ==========================================
-# macOS
-.DS_Store
-.AppleDouble
-.LSOverride
-Icon?
-._*
-
-# Windows
-Thumbs.db
-Thumbs.db:encryptable
-ehthumbs.db
-ehthumbs_vista.db
-*.stackdump
-[Dd]esktop.ini
-$RECYCLE.BIN/
-
-# Linux
-*~
-.directory
-.trash
-
-# ==========================================
-# IDEs and Text Editors
-# ==========================================
-# Visual Studio Code
-.vscode/*
-!.vscode/settings.json
-!.vscode/tasks.json
-!.vscode/launch.json
-!.vscode/extensions.json
-*.code-workspace
-
-# JetBrains (IntelliJ, CLion, PyCharm, RustRover, GoLand, etc.)
-.idea/
-*.iml
-*.iws
-*.ipr
-cmake-build-*/
-
-# Visual Studio / Visual C++
-.vs/
-*.suo
-*.user
-*.userosct
-*.sln.docstates
-
-# Sublime Text & Atom
-*.sublime-project
-*.sublime-workspace
-.atom/
-
-# Vim & Emacs
-.*.sw[a-p]
-.*.sw?
-*.un~
-*~
-\#*\#
-.\#*
-
-# ==========================================
 # Python
-# ==========================================
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
-env/
-venv/
-ENV/
-env.bak/
-venv.bak/
 .venv/
+venv/
+env/
+ENV/
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
 .coverage
 htmlcov/
-.tox/
 
-# ==========================================
-# C and C++
-# ==========================================
-# Object & compiled files
+# C / C++
 *.o
 *.obj
 *.ko
@@ -92,12 +22,8 @@ htmlcov/
 *.a
 *.la
 *.lo
-*.so
-*.so.*
 *.dylib
 *.dll
-
-# Executables
 *.exe
 *.out
 *.app
@@ -105,16 +31,12 @@ htmlcov/
 *.x86_64
 *.hex
 a.out
-
-# Debugging symbols & caches
 *.dSYM/
 *.pdb
 *.ilk
 *.idb
 *.gch
 *.pch
-
-# CMake build outputs
 CMakeCache.txt
 CMakeFiles/
 Makefile
@@ -122,25 +44,9 @@ cmake_install.cmake
 CMakeScripts/
 Testing/
 
-# ==========================================
-# Rust
-# ==========================================
-target/
-**/*.rs.bk
-Cargo.lock
-
-# ==========================================
-# Go
-# ==========================================
-*.test
-go.work
-
-# ==========================================
-# Java and Kotlin
-# ==========================================
+# Java / Kotlin
 *.class
 *.ctxt
-.mtj.tmp/
 *.jar
 *.war
 *.nar
@@ -152,9 +58,15 @@ build/
 bin/
 out/
 
-# ==========================================
-# JavaScript / TypeScript / Node.js
-# ==========================================
+# Rust / Go / .NET
+target/
+**/*.rs.bk
+*.test
+go.work
+obj/
+*.cache
+
+# Node.js / TypeScript
 node_modules/
 npm-debug.log*
 yarn-debug.log*
@@ -165,18 +77,7 @@ dist-ssr/
 *.tsbuildinfo
 .eslintcache
 
-# ==========================================
-# C# and .NET
-# ==========================================
-bin/
-obj/
-*.cache
-
-# ==========================================
-# SQL and Databases (MySQL, Oracle, SQLite, PostgreSQL)
-# (Keeps .sql solution files, ignores local data, dumps, and logs)
-# ==========================================
-# General DB dumps & data files
+# Databases
 *.sqlite
 *.sqlite3
 *.db
@@ -185,8 +86,6 @@ obj/
 *.db-shm
 *.dump
 *.dmp
-
-# MySQL
 .mysql_history
 *.myd
 *.myi
@@ -195,8 +94,6 @@ ibdata*
 ib_logfile*
 mysql-bin.*
 *.err
-
-# Oracle / PL-SQL
 .sqlplus_history
 sqlnet.log
 *.dbf
@@ -205,8 +102,6 @@ sqlnet.log
 *.trc
 *.trm
 *.ora
-
-# MongoDB
 .dbshell
 .mongorc.js
 mongod.lock
@@ -215,16 +110,33 @@ dump/
 diagnostic.data/
 WiredTiger*
 *.wt
-
-# Database GUI Tools (DBeaver, MySQL Workbench, MongoDB Compass, etc.)
 .dbeaver/
 *.mwb.bak
 
-# ==========================================
-# General & Temporary Files
-# ==========================================
+# Logs
 *.log
 *.tmp
-*.temp
 *.bak
+
+# OS
+Thumbs.db
+ehthumbs.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# IDE
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+.idea/
 *.swp
+*.swo
+*~
+*.suo
+*.user
